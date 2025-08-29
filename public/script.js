@@ -1,7 +1,7 @@
 let jugadas = ["piedra", "papel", "tijera"];
 let jugada = prompt("elegi una jugada piedra, papel o tijera");
 let jugadapc = jugadas[Math.floor(Math.random() * 3)];
-console.log("La jugada de la PC es " + jugadapc);
+console.log("La jugada de la pc es " + jugadapc);
 if (jugada == jugadapc) {
   console.log("EMPATARON ambos eligieron el mismo");
 }
